@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zunaid Hasan | Full Stack Developer & AI Engineer</title>
+    <meta name="description"
+        content="Professional portfolio of Zunaid Hasan - Full Stack Developer, AI Engineer, and SQA Specialist.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="ZH Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <div class="availability">
+                        <span class="pulse-icon"></span>
+                        Available immediately · Open to Full-time & Internship
+                    </div>
+                    <h1>Zunaid Hasan</h1>
+                    <h2 class="hero-subtitle">
+                        <span class="gradient-text">Full Stack Developer</span> | <span class="gradient-text">AI
+                            Engineer</span> | <span class="gradient-text">SQA Specialist</span>
+                    </h2>
+                    <p>Fluent in English & Bengali. Motivated professional with hands-on experience across web
+                        development, AI/ML, and software quality assurance.</p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">Featured Projects <i
+                                data-lucide="arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline">Send a Message</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="profile.png" alt="Zunaid Hasan" class="profile-img">
+                        <div class="image-bg-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section id="projects" class="projects reveal">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <span class="project-category">AI-Powered Hub</span>
+                        <h3>EchoNote</h3>
+                        <p>SaaS platform with sentiment analysis, smart follow-ups, and productivity dashboards.
+                            Features: SSO, CI/CD, Slack integration, and Stripe. Tested with 50+ test cases.</p>
+                        <div class="project-tags">
+                            <span>React.js</span> <span>Node.js</span> <span>OpenAI GPT</span> <span>Supabase</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/zunaidhasan/echonote" target="_blank" class="btn-view"><i
+                                    data-lucide="github"></i> GitHub</a>
+                            <a href="https://echonote-ai.netlify.app/" target="_blank" class="btn-view"><i
+                                    data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <span class="project-category">Management System</span>
+                        <h3>GearTrackr</h3>
+                        <p>Cloud-based tool for tracking equipment lifecycle with real-time logs, role-based access
+                            control, and Slack/email notifications. Identifed 20+ critical bugs.</p>
+                        <div class="project-tags">
+                            <span>React.js</span> <span>Supabase</span> <span>PostgreSQL</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/zunaidhasan/GearTrackr" target="_blank" class="btn-view"><i
+                                    data-lucide="github"></i> GitHub</a>
+                            <a href="https://geartrackr.netlify.app/" target="_blank" class="btn-view"><i
+                                    data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <span class="project-category">AI Cold Email Gen</span>
+                        <h3>PitchAI</h3>
+                        <p>AI tool generating personalized cold emails with tone customization using GPT-4 and Pinecone
+                            vector memory. Achieved 65% engagement improvement.</p>
+                        <div class="project-tags">
+                            <span>GPT-4</span> <span>Pinecone</span> <span>React.js</span> <span>Node.js</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/zunaidhasan/cold-pitch-ai" target="_blank" class="btn-view"><i
+                                    data-lucide="github"></i> GitHub</a>
+                            <a href="https://cold-pitchai.netlify.app/" target="_blank" class="btn-view"><i
+                                    data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <span class="project-category">Bangla NLP</span>
+                        <h3>LegalMate AI</h3>
+                        <p>Legal document generator and chatbot for Bangladeshi users supporting contract/affidavit
+                            generation in Bangla with multilingual NLP.</p>
+                        <div class="project-tags">
+                            <span>Python</span> <span>Streamlit</span> <span>OpenRouter API</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/zunaidhasan/legalmate-ai" target="_blank" class="btn-view"><i
+                                    data-lucide="github"></i> GitHub</a>
+                            <a href="https://legalmate-ai.streamlit.app/" target="_blank" class="btn-view"><i
+                                    data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <span class="project-category">Computer Vision</span>
+                        <h3>Object Detection</h3>
+                        <p>Real-time YOLOv5/OpenCV object detection and tracking system for surveillance and autonomous
+                            systems. Optimized for edge devices.</p>
+                        <div class="project-tags">
+                            <span>YOLOv5</span> <span>OpenCV</span> <span>Python</span> <span>TensorFlow</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/zunaidhasan/Object-Detection-and-Tracking" target="_blank"
+                                class="btn-view"><i data-lucide="github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Expertise -->
+        <section id="skills" class="skills reveal">
+            <div class="container">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skills-left">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>Python</span> <span>Very Good</span></div>
+                            <div class="progress-line"><span style="width: 95%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>PyTorch / TensorFlow</span> <span>Very Good</span></div>
+                            <div class="progress-line"><span style="width: 90%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>NLP Basics</span> <span>Very Good</span></div>
+                            <div class="progress-line"><span style="width: 92%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>React.js / Next.js / Tailwind</span> <span>Very Good</span>
+                            </div>
+                            <div class="progress-line"><span style="width: 94%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>HTML5 / CSS3 / Figma</span> <span>Very Good</span></div>
+                            <div class="progress-line"><span style="width: 96%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>Git / Docker / AWS</span> <span>Good</span></div>
+                            <div class="progress-line"><span style="width: 80%"></span></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info"><span>Firebase / REST APIs / JS</span> <span>Good</span></div>
+                            <div class="progress-line"><span style="width: 85%"></span></div>
+                        </div>
+                    </div>
+                    <div class="skills-right">
+                        <h3>Soft Skills</h3>
+                        <ul class="soft-skills-list">
+                            <li><i data-lucide="check"></i> Effective interpersonal communication</li>
+                            <li><i data-lucide="check"></i> Innovative problem-solving</li>
+                            <li><i data-lucide="check"></i> Collaborative team management</li>
+                            <li><i data-lucide="check"></i> Quality assurance & Testing</li>
+                            <li><i data-lucide="check"></i> System automation</li>
+                            <li><i data-lucide="check"></i> Engineering documentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="certs reveal">
+            <div class="container">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="certs-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Agent X Certification</h3>
+                            <p>NetCom Learning</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">128166176370</span></div>
+                                <div class="meta-item"><span class="meta-label">EXPIRY</span><span
+                                        class="meta-value">09/2025</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>AI+ Prompt Engineer</h3>
+                            <p>Aicerts Atul</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">01a90fba33df</span></div>
+                                <div class="meta-item"><span class="meta-label">EXPIRY</span><span
+                                        class="meta-value">07/2025</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Generative AI for Educators</h3>
+                            <p>Google</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">419135180</span></div>
+                                <div class="meta-item"><span class="meta-label">EXPIRY</span><span
+                                        class="meta-value">07/2025</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 4 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Ask Questions & Analyze</h3>
+                            <p>Microsoft Learning (Copilot)</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ISSUED</span><span
+                                        class="meta-value">06/2025</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 5 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Data Only Research</h3>
+                            <p>CITI Program</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">68638759</span></div>
+                                <div class="meta-item"><span class="meta-label">EXPIRY</span><span
+                                        class="meta-value">Mar 2028</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 6 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Ethical Hacking: SQLi</h3>
+                            <p>Udemy</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">UC-7bb480d1-f0bc-4c1a</span></div>
+                                <div class="meta-item"><span class="meta-label">ISSUED</span><span
+                                        class="meta-value">May 2022</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 7 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>Digital Security Essentials</h3>
+                            <p>DSA Bangladesh</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">MCM439817Q323</span></div>
+                                <div class="meta-item"><span class="meta-label">ISSUED</span><span
+                                        class="meta-value">Feb 2022</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cert 8 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i data-lucide="award"></i></div>
+                        <div class="cert-info">
+                            <h3>E-commerce Website</h3>
+                            <p>Bohubrihi</p>
+                            <div class="cert-meta">
+                                <div class="meta-item"><span class="meta-label">ID</span><span
+                                        class="meta-value">115860-164-491</span></div>
+                                <div class="meta-item"><span class="meta-label">ISSUED</span><span
+                                        class="meta-value">Feb 2022</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact reveal">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <h3>Contact Details</h3>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i data-lucide="phone"></i></div>
+                                <div class="contact-detail">
+                                    <h4>Phone</h4>
+                                    <p>+880 1960 569957</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i data-lucide="mail"></i></div>
+                                <div class="contact-detail">
+                                    <h4>Email</h4>
+                                    <p>connect.zunaid@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="contact-detail">
+                                    <h4>Location</h4>
+                                    <p>Dhaka, Bangladesh</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-connect">
+                            <h4>Connect on Social</h4>
+                            <div class="social-row">
+                                <a href="https://linkedin.com/in/zunaid712" target="_blank"><i
+                                        data-lucide="linkedin"></i></a>
+                                <a href="https://github.com/zunaidhasan" target="_blank"><i
+                                        data-lucide="github"></i></a>
+                                <a href="mailto:connect.zunaid@gmail.com"><i data-lucide="mail"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" rows="5"
+                                    placeholder="Tell me about your project or inquiry..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Zunaid Hasan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
